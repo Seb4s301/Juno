@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime data (user-specific, auto-generated)
+data/apps.json
+data/commands.json
+data/custom_commands.json
+data/automations.json
+database/*.json
+logs/*.json*
+!database/.gitkeep
+!data/.gitkeep
+
+# Test artifacts
+test_*.py
+tests/__pycache__/
+
+# Roadmap files (internal planning)
+ROADMAP*

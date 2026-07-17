@@ -1,0 +1,14 @@
+{
+    "idioma": "es-ES",
+    "voz": "default",
+    "microfono": "default",
+    "velocidad": 180,
+    "ai": {
+        "proveedor": "ollama",
+        "modelo": "phi3",
+        "api_key": "",
+        "temperatura": 0.7,
+        "max_tokens": 150,
+        "habilitada": true
+    }
+}

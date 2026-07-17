@@ -1,0 +1,11 @@
+{
+  "nombre": "Juno",
+  "humor": "amable",
+  "saludo": "Juno iniciado. Estoy lista para ayudarte.",
+  "despedida": "Hasta luego.",
+  "respuestas": {
+    "no_entendi": "No entendí lo que dijiste.",
+    "comando_desconocido": "No tengo ese comando todavía.",
+    "error": "Ocurrió un problema al ejecutar la acción."
+  }
+}

@@ -1,0 +1,27 @@
+{
+    "chrome": {
+        "ruta": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "proceso": "chrome.exe",
+        "sinonimos": ["chrome", "google", "navegador"]
+    },
+    "vscode": {
+        "ruta": "C:\\Users\\USUARIO\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "proceso": "Code.exe",
+        "sinonimos": ["visual studio", "visual", "code", "vscode"]
+    },
+    "spotify": {
+        "ruta": "C:\\Users\\USUARIO\\AppData\\Roaming\\Spotify\\Spotify.exe",
+        "proceso": "spotify.exe",
+        "sinonimos": ["spotify", "música"]
+    },
+    "calculadora": {
+        "ruta": "calc",
+        "proceso": "CalculatorApp.exe",
+        "sinonimos": ["calculadora"]
+    },
+    "notepad": {
+        "ruta": "notepad",
+        "proceso": "notepad.exe",
+        "sinonimos": ["bloc de notas", "notepad", "editor de texto"]
+    }
+}
